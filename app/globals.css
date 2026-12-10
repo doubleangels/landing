@@ -139,3 +139,60 @@ a {
   transform: translate(2px, -2px);
   opacity: 1;
 }
+
+.back {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.back:hover {
+  color: var(--text-primary);
+}
+
+.prose p,
+.prose li {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.prose p + p,
+.prose p + ul,
+.prose ul + p {
+  margin-top: 1rem;
+}
+
+.prose ul {
+  padding-left: 1.25rem;
+}
+
+.prose li + li {
+  margin-top: 0.25rem;
+}
+
+.prose a,
+.links .current {
+  color: var(--text-primary);
+}
+
+.prose a {
+  text-decoration: underline;
+  text-decoration-color: var(--border-color);
+  text-underline-offset: 4px;
+}
+
+.prose a:hover {
+  text-decoration-color: var(--text-primary);
+  color: var(--accent);
+}
+
+.prose code {
+  font-size: 0.9em;
+}
+
+.updated {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}

@@ -1,4 +1,4 @@
-import '../liro.css';
+import '../../globals.css';
 
 export const metadata = {
   title: 'Liro',
@@ -11,7 +11,7 @@ export default function LiroLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <main>{children}</main>
+        <div className="container">{children}</div>
       </body>
     </html>
   );
