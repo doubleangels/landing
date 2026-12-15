@@ -7,7 +7,7 @@ export const metadata = {
 export default function LiroPrivacy() {
   return (
     <>
-      <LiroHeader title="Privacy Policy" subtitle="What Liro stores and sends." updated="December 9, 2026" />
+      <LiroHeader title="Privacy Policy" subtitle="What Liro stores and sends." updated="December 15, 2026" />
       <main>
         <Section title="What Liro Stores">
           <p>
@@ -51,10 +51,43 @@ export default function LiroPrivacy() {
             used only to fix bugs.
           </p>
         </Section>
+        <Section title="Optional Online Features">
+          <p>
+            Each of these is off until you turn it on in Liro&apos;s settings, and most need an API key from your own
+            account with that service. Liro sends the request straight from your phone to the service, using your key.
+            Keys are stored encrypted on the phone and are never included in backups. Each service handles what it
+            receives under its own privacy policy and your account terms with it.
+          </p>
+          <ul>
+            <li>
+              <strong>AI (Claude by Anthropic, Gemini by Google, or OpenAI):</strong> AI always runs on the provider you
+              choose, not on your phone. When AI is on, Liro sends that provider the text each feature needs. The daily
+              briefing sends that day&apos;s overview, such as appointments, tasks and habits. The weekly recap sends
+              that week&apos;s summary. Medications, doses and refills are never sent. Tags, drafts and rewording send the text you are
+              working on. The briefing is written once a day just after midnight, even if you don&apos;t open Liro.
+              Written briefings and recaps are kept encrypted on the phone and deleted when you turn AI off. On
+              Gemini&apos;s free tier, Google may use requests to improve its products.
+            </li>
+            <li>
+              <strong>Weather (Pirate Weather) and air quality (Open-Meteo):</strong> the place you set, or your
+              phone&apos;s location rounded to about 10 km.
+            </li>
+            <li>
+              <strong>Travel time (Google Routes):</strong> your phone&apos;s location rounded to about 100 m and the
+              place of your next appointments.
+            </li>
+            <li>
+              <strong>Medication lookup (openFDA):</strong> the medication name you look up, only when you tap to look it
+              up.
+            </li>
+          </ul>
+        </Section>
         <Section title="Other Services">
           <p>
-            If you allow it, Liro reads and writes Health Connect, your calendar and your contacts on the phone. That data
-            stays on the phone.
+            If you allow it, Liro reads and writes Health Connect, your calendar and your contacts on the phone, and reads
+            your call log, text messages and messaging notifications to note when you last talked to someone. That data
+            stays on the phone. The Liro watch app talks only to your phone over Bluetooth or local Wi-Fi and makes no
+            internet requests of its own.
           </p>
         </Section>
         <Section title="Contact">
