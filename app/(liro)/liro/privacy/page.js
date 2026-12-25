@@ -7,7 +7,7 @@ export const metadata = {
 export default function LiroPrivacy() {
   return (
     <>
-      <LiroHeader title="Privacy Policy" subtitle="What Liro stores and sends." updated="December 15, 2026" />
+      <LiroHeader title="Privacy Policy" subtitle="What Liro stores and sends." updated="December 25, 2026" />
       <main>
         <Section title="What Liro Stores">
           <p>
@@ -24,11 +24,17 @@ export default function LiroPrivacy() {
           <ul>
             <li>create a &quot;Liro Backups&quot; folder in your Drive,</li>
             <li>upload encrypted backup files to it, list them, download them to restore, and delete old ones,</li>
+            <li>
+              if you turn on Sync With Another Phone, create a &quot;Liro Sync&quot; folder, upload one encrypted file per
+              phone to it, download the other phone&apos;s file, and replace or remove its own,
+            </li>
             <li>read your Google account&apos;s email address to show which account is connected.</li>
           </ul>
           <p>
             Liro cannot see or change any other file in your Drive. Backups are encrypted on your phone with a passphrase
-            only you know before they are uploaded, so their contents cannot be read in Drive. Your email address is kept
+            only you know before they are uploaded, so their contents cannot be read in Drive. Sync files are encrypted the
+            same way. They hold a full copy of your Liro data and the settings that sync between phones, and only phones
+            that know your backup passphrase can open them. Your email address is kept
             only on your phone. You can disconnect Google Drive in Liro at any time, which withdraws Liro&apos;s access.
             You can also remove access at{' '}
             <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Backup files you
@@ -40,7 +46,7 @@ export default function LiroPrivacy() {
               Google API Services User Data Policy
             </a>
             , including the Limited Use requirements. Data from Google APIs is used only to store and restore your
-            backups. It is not used for advertising, not sold, not used to train AI models, and not read by people.
+            backups and to keep your own phones in sync. It is not used for advertising, not sold, not used to train AI models, and not read by people.
           </p>
         </Section>
         <Section title="Crash and Error Reports">
